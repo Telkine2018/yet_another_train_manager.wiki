@@ -9,10 +9,10 @@ A YATM combinator may work in different modes:
 
 1. Mode: Depot -
 
-2. Mode: Provider
+1. Mode: Provider
 
-3. Mode: Requester
+1. Mode: Requester
 
-4. Mode: Provider & Requester
+1. Mode: Provider & Requester
 
 
