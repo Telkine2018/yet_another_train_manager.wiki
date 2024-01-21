@@ -8,5 +8,7 @@ YATM adds a new type of combinator which must be put near a trainstop.
 A YATM combinator may work in different modes:
 
 1. Mode: Depot
+2. Mode: Provider
+3. Mode: Provider
 
 
