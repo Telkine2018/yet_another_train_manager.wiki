@@ -10,23 +10,23 @@ YATM adds a new type of combinator which must be put near a trainstop.
 
 A YATM combinator may work in different modes:
 
-1. **Depot**
+1. **Depot**: a station that keep a train not involved in a delivery
 
-1. **Provider**
+1. **Provider**: a station that provides some items or/and some fluids to other stations of the network
 
-1. **Requester**
+1. **Requester**: a station that requests some items/fluids from the network
 
-1. **Provider & Requester**
+1. **Provider & Requester**: a station that provides some items/fluids to the network and also requests other items/fluids 
 
-1. **Buffer**
+1. **Buffer**: a station that holds a train which can request its contents from the network and performs multiple deliveries aferward. Acts as a provider  for requester station.
 
-1. **Refueler**
+1. **Refueler**: a station that can automatically refuel locomotives when they becomes low in fuel.
 
-1. **Builder**
+1. **Builder**: a station that can build / dismantle train depending on the need of the network. You have to provide all the items and fuel necessary to build the train in a chest near the Yatm combinator.
 
-1. **Feeder**
+1. **Feeder**: A provider station that contains a single train that has to be filled by the player. The content of the train is made available to the network.
 
-1. **Teleporter**
+1. **Teleporter**: A end game station that can teleport a train to another teleport station. Each teleport station has range (default 300 tiles). Any train starting from a start station can automatically use a teleport station in range to another destination teleport station in range of the destination station.
 
 
 
