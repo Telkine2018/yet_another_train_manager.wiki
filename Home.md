@@ -2,6 +2,7 @@
 
 * The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/consumer (as LTN does)
 
+* Can do multiple pickups for a single delivery
 
 Some stations publish the items/fluids they produce. Some other stations request some items/fluids. Yatm pick trains from a pool of depot to transport the item/fluid from the producer station to the provider station.
 
