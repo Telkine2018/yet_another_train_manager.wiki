@@ -34,6 +34,7 @@ A YATM combinator may work in different modes:
 
 Each mode has its own set of parameters.
 
+
 ## Simple setup
 
 1. Place a trainstop with a Yatn combinator near. Select **depot** mode for combinator. Add a train and route it to station.
@@ -77,6 +78,19 @@ to test the unloading of an item/fluid:
 This will work even for partial loading and unloading.
 
 For station that can provide/request item/fluid, there is a signal to contains the type of operation (1 loading , 2 unloading)
+
+## Combinator colors
+
+1. Black: not connected
+1. Grey: provider, nothing provided
+1. Green: provider idle
+1. Yellow: delivery ongoing
+1. Orange: requester idle
+1. Red: requester, missing item/fluid
+1. Blue: depot, train assigned
+1. Cyan: depot, free
+
+
 
 ## Buffer station
 
