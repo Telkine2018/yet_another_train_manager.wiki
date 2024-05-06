@@ -62,12 +62,29 @@ Any signals from the **GREEN** wire with a negative value will be recognized as 
 
 During a load/unload session, the combinator output the invert value of the content of the train after the session.
 
-So to test the loading of an item/fluid:
+So to test the end of the loading of an item/fluid:
 
-`** (output of the combinator) + (content of the train)  < 0**`
+`(output of the combinator) + (content of the train)  < 0`
 
 to test the unloading of an item/fluid:
 
-`** (output of the combinator) + (content of the train)  > 0**`
+`(output of the combinator) + (content of the train)  > 0`
 
 This will work even for partial loading and unloading.
+
+For station that can provide/request item/fluid, there is a signal to contains the type of operation (1 loading , 2 unloading)
+
+## Buffer station
+
+A buffer station acts as a request station and a provider station at the same time. A train is hired from a depot and the request are processed. Then the content of the train is dispatched to other requester station. The stations should be properly setup to handle partial deliveries.
+
+A train can be locked to the depot. Otherwise if a train is scheduled to be empty after a delivery, it will be released to the depot. A new train is hired for the station.
+
+## Refueler station
+
+If present, train low in fuel will be redirected to a refueler station. Otherwise it will be stuck to its depot.
+
+## Builder station
+
+A builder station is a kind of depot station that can add / remove train depending on the need of the network. The train layout is done in the configuration of the station. A chest with the items (included fuel) required to build the train should be placed need the Yatn combinator. When building a train, the items are removed from the chest. When removing a train, the items are put back to the chest.
+
