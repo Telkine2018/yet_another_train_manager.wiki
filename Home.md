@@ -54,7 +54,7 @@ The configuration of a combinator can be done either by the configuration dialog
 
 Any signals from the **RED** wire with a negative will be recognized as additional request.
 
-Any signals from the **GREEN** wire with a negative will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized a priority value by product.
+Any signals from the **GREEN** wire with a negative value will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized as a priority value by product.
 
 
 
