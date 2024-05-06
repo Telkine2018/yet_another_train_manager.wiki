@@ -28,7 +28,7 @@ A YATM combinator may work in different modes:
 1. **Feeder**: A provider station that contains a single train that has to be filled by the player. The content of the train is made available to the network.
 1. **Teleporter**: A end game station that can teleport a train to another teleport station. Each teleport station has range (default 300 tiles). Any train starting from a start station can automatically use a teleport station in range to another destination teleport station in range of the destination station.
 
-Each mod has its own set of parameters.
+Each mode has its own set of parameters.
 
 ## Simple setup
 
@@ -58,11 +58,16 @@ Any signals from the **RED** wire with a negative will be recognized as addition
 
 Any signals from the **GREEN** wire with a negative value will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized as a priority value by product.
 
+# Combinator output
 
+During a load/unload session, the combinator output the invert value of the content of the train after the session.
 
+So to test the loading of an item/fluid:
 
+**<output of the combinator> + <content of the train>  < 0**
 
+to test the unloading of an item/fluid:
 
+**<output of the combinator> + <content of the train>  > 0**
 
-
-
+This will work even for partial loading and unloading.
