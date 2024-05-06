@@ -1,17 +1,11 @@
 ## Features
 
 * The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/consumer (as LTN does)
-
 * Partial load and unload 
-
 * Combined pickups in different stations for a single delivery (option in requester stations)
-
 * Multiple delivery with single using buffer station
-
 * Filter train at each station depending on train composition
-
 * Use last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
-
 * Native support for Space Exploration elevator
 
 
