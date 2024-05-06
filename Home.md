@@ -32,9 +32,34 @@ Each mod has its own set of parameters.
 
 ## Simple setup
 
-1. Place a trainstop with a Yatn combinator near. Select *depot* mode for combinator. Add a train and route it to station.
+1. Place a trainstop with a Yatn combinator near. Select **depot** mode for combinator. Add a train and route it to station.
 
-2. Place a trainstop with a Yatn combinator in mode *provider*
+2. Place a trainstop with a Yatn combinator in mode **provider**. Connect the container with provided items to the input of the combinator with a **RED ** wire. Place some inserter to load items into trains (for automatic train layout).
+
+3. Place a trainstop with a Yatn combinator in mode **requester**. Place some inserter to unload items from trains. In the parameter dialog, select the request item(s), the quantity to request and the minimum quantity for a delivery.
+
+This should work. When hovering the mouse over a combinator, you can see the state of the trains and deliveries.
+
+## Layouts
+
+Each station has a train layout that list the trains that are allowed at this station. There are two kinds of layout:
+
+* Generic layout can have only 3 different elements, locomotive, cargo wagon, fluid wagon. Any train entity matching the type of the element will be accepted
+
+* Specific layout contains exact train element class.
+
+## Combinator configuration
+
+The configuration of a combinator can be done either by the configuration dialog or by signals (signals overrides configuration dialog). Specific signal are defined most of the parameters of the combinator.
+
+Any signals from the **RED** wire with a negative will be recognized as additional request.
+
+Any signals from the **GREEN** wire with a negative will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized a priority value by product.
+
+
+
+
+
 
 
 
