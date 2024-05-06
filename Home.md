@@ -86,5 +86,26 @@ If present, train low in fuel will be redirected to a refueler station. Otherwis
 
 ## Builder station
 
-A builder station is a kind of depot station that can add / remove train depending on the need of the network. The train layout is done in the configuration of the station. A chest with the items (included fuel) required to build the train should be placed need the Yatn combinator. When building a train, the items are removed from the chest. When removing a train, the items are put back to the chest.
+A builder station is a kind of depot station that can add / remove train depending on the need of the network. The train layout is done in the configuration of the station. A chest with the items (included fuel) required to build the train should be placed need the Yatn combinator. When building a train, the items are removed from the chest. When removing a train, the items are put back to the chest. A builder station cannot remove more train than added.
 
+To have a functional station, don't forget to put a signal at the entrance of the station and leave a straight rail long enough for a single carriage behind it.
+
+## Feeder station
+
+A feeder station is a kind of provider station where the provider content is the content of the train.
+
+## Teleporter station
+
+An end-game station that can teleport train. When there is journey from a source station to a destination, Yatn check the existence of a teleport station in the range of the source station, and another teleport station in the range of the destination station. In this case, the train is sent to first teleport station, is teleported to the second teleport station and then route to the destination station.
+
+A teleport event cost 1GJ of energy. A teleport can draw up to 200MW from the power grid.
+
+A teleporter station output a signal contains the count of trains using the station. May be used for control flow.
+
+# Train limit
+
+Train limit will work properly with Yatn only if the station name is unique for a network. If a train limit is set for a station and the limit is reached, the train is routed to the nearest depot and will wait until the station become available.
+
+# Disable signal
+
+A station can be disabled either by configuration or by signal. A disabled station proceed all current operations (delivery, teleport, ...) but does not initiate new ones. When copying a station, it is disabled.
