@@ -102,10 +102,10 @@ A teleport event cost 1GJ of energy. A teleport can draw up to 200MW from the po
 
 A teleporter station output a signal contains the count of trains using the station. May be used for control flow.
 
-# Train limit
+## Train limit
 
 Train limit will work properly with Yatn only if the station name is unique for a network. If a train limit is set for a station and the limit is reached, the train is routed to the nearest depot and will wait until the station become available.
 
-# Disable signal
+## Disable signal
 
 A station can be disabled either by configuration or by signal. A disabled station proceed all current operations (delivery, teleport, ...) but does not initiate new ones. When copying a station, it is disabled.
