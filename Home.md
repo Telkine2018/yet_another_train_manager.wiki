@@ -48,6 +48,8 @@ Each station has a train layout that list the trains that are allowed at this st
 
 * Specific layout contains exact train element class.
 
+Yatn try to find a default layout from the inserter/pump/loader connected to the station. This configuration can be changed in the configuration dialog. Clearing the configuration restores the default layout.
+
 ## Combinator configuration
 
 The configuration of a combinator can be done either by the configuration dialog or by signals (signals overrides configuration dialog). Specific signal are defined most of the parameters of the combinator.
@@ -55,6 +57,7 @@ The configuration of a combinator can be done either by the configuration dialog
 Any signals from the **RED** wire with a negative will be recognized as additional request.
 
 Any signals from the **GREEN** wire with a negative value will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized as a priority value by product.
+
 
 
 
