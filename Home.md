@@ -1,14 +1,13 @@
 ## Features
 
-* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/consumer (as LTN does)
-* Partial load and unload 
-* Combined pickups in different stations for a single delivery (option in requester stations)
-* Multiple delivery with single using buffer station
+* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/consumer
+* Combined pickup with the same train (option in requester stations)
+* Combined drop off with the same train using buffer station
 * Filter train at each station depending on train composition
 * Use last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
 * Native support for Space Exploration elevator
-* Builder station to automatically add / remove train train
-* End game teleport station
+* Builder station to automatically add / remove train
+* Endgame teleport station
 
 ## General behavior
 
@@ -119,6 +118,10 @@ An end-game station that can teleport train. When there is journey from a source
 A teleport event cost 1GJ of energy. A teleport can draw up to 200MW from the power grid.
 
 A teleporter station output a signal contains the count of trains using the station. May be used for control flow.
+
+It mays happen that teleportation fails (rarely). The train is destroyed.
+
+Teleportation cannot take place if there is not a route from the source station to the target station.
 
 ## Train limit
 
