@@ -7,7 +7,8 @@
 * Filter train at each station depending on train composition
 * Use last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
 * Native support for Space Exploration elevator
-
+* Builder station to automatically add / remove train train
+* End game teleport station
 
 Some stations publish the items/fluids they produce. Some other stations request some items/fluids. Yatm pick trains from a pool of depot to transport the item/fluid from the producer station to the provider station.
 
@@ -27,6 +28,13 @@ A YATM combinator may work in different modes:
 1. **Feeder**: A provider station that contains a single train that has to be filled by the player. The content of the train is made available to the network.
 1. **Teleporter**: A end game station that can teleport a train to another teleport station. Each teleport station has range (default 300 tiles). Any train starting from a start station can automatically use a teleport station in range to another destination teleport station in range of the destination station.
 
+Each mod has its own set of parameters.
+
+## Simple setup
+
+1. Place a trainstop with a Yatn combinator near. Select *depot* mode for combinator. Add a train and route it to station.
+
+2. Place a trainstop with a Yatn combinator in mode *provider*
 
 
 
