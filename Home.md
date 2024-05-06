@@ -58,16 +58,16 @@ Any signals from the **RED** wire with a negative will be recognized as addition
 
 Any signals from the **GREEN** wire with a negative value will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized as a priority value by product.
 
-# Combinator output
+## Combinator output
 
 During a load/unload session, the combinator output the invert value of the content of the train after the session.
 
 So to test the loading of an item/fluid:
 
-**<output of the combinator> + <content of the train>  < 0**
+`** (output of the combinator) + (content of the train)  < 0**`
 
 to test the unloading of an item/fluid:
 
-**<output of the combinator> + <content of the train>  > 0**
+`** (output of the combinator) + (content of the train)  > 0**`
 
 This will work even for partial loading and unloading.
