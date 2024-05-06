@@ -89,8 +89,6 @@ For station that can provide/request item/fluid, there is a signal to contains t
 1. Blue: depot, train assigned
 1. Cyan: depot, free
 
-
-
 ## Buffer station
 
 A buffer station acts as a request station and a provider station at the same time. A train is hired from a depot and the request are processed. Then the content of the train is dispatched to other requester station. The stations should be properly setup to handle partial deliveries.
@@ -130,3 +128,22 @@ Train limit will work properly with Yatn only if the station name is unique for 
 ## Disable signal
 
 A station can be disabled either by configuration or by signal. A disabled station proceed all current operations (delivery, teleport, ...) but does not initiate new ones. When copying a station, it is disabled.
+
+## Precise loading
+
+It is possible to use a transfer controller in order to have a precise control of the loading process.
+
+1. Place a transfer controller near each wagon site 
+1. On the first controller, select this option "Direct connection to YATN"
+1. If necessary, connect the output of the transfer controller to set the filter of the loading filtered inserters
+
+Actions:
+
+- Analyze current delivery and set filters on each wagon
+- Output missing items to the filtered inserters
+
+## Demonstration base
+
+A [base using YATM](https://drive.google.com/file/d/1cCM0B0Ngkt2F7V4YyC1lu56qN35Am_R4/view?usp=sharing)
+About 3000 SPM
+Use builder station, teleporter station
