@@ -1,6 +1,6 @@
 ## Features
 
-* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/consumer
+* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/requester
 * Combined pickup with the same train (option in requester stations)
 * Combined drop off with the same train using buffer station
 * Filter train at each station depending on train composition
@@ -13,6 +13,7 @@
 
 Some stations publish the items/fluids they produce. 
 Some other stations request some items/fluids. 
+A station can request some items/fluids and provide others.
 Yatm pick trains from a pool of depot to transport the item/fluid from the producer station to the provider station.
 
 ## Combinator
