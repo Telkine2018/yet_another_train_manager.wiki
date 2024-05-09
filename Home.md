@@ -88,6 +88,7 @@ For station that can provide/request item/fluid, there is a signal to contains t
 1. Red: requester, missing item/fluid
 1. Blue: depot, train assigned
 1. Cyan: depot, free
+1. Pink: inactive station
 
 ## Buffer station
 
