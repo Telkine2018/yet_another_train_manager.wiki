@@ -14,7 +14,7 @@
 Some stations publish the items/fluids they produce. 
 Some other stations request some items/fluids. 
 A station can request some items/fluids and provide others.
-Yatm pick trains from a pool of depot to transport the item/fluid from the producer station to the provider station.
+Yatm pick trains from a pool of depot to transport the item/fluid from the producer station to the requester station.
 
 ## Combinator
 
@@ -69,11 +69,11 @@ During a load/unload session, the combinator output the invert value of the cont
 
 So to test the end of the loading of an item/fluid:
 
-`(output of the combinator) + (content of the train)  < 0`
+`Wait while (output of the combinator) + (content of the train) < 0`
 
 to test the unloading of an item/fluid:
 
-`(output of the combinator) + (content of the train)  > 0`
+`Wait while (output of the combinator) + (content of the train) > 0`
 
 This will work even for partial loading and unloading.
 
@@ -143,6 +143,10 @@ Actions:
 
 - Analyze current delivery and set filters on each wagon
 - Output missing items to the filtered inserters
+
+# Troubleshootings
+
+If something goes wrong, switch train with problems to manual mode. The train can be safely send to any YATM stations for unloading (they are ignored by YATN). Then send train to depot again.
 
 ## Basic station setup blueprints
 
