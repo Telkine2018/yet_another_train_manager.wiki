@@ -1,13 +1,13 @@
 ## Features
 
 * The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/requester
-* Combined pickup with the same train (option in requester stations)
-* Combined drop off with the same train using buffer station
-* Filter train at each station depending on train composition
-* Use last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
-* Native support for Space Exploration elevator
-* Builder station to automatically add / remove train
-* Endgame teleport station
+* It can combine pickup for the same delivery (option in requester stations)
+* It can combine drop off with the same pickup using buffer station
+* Train are filtered at each station depending on train composition
+* It use the last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
+* It has native support for Space Exploration elevator with inter-surface deliveries
+* It has **Builder** station to automatically add / remove train depending on the need of the network
+* It has endgame teleport station to help improve traffic flow
 
 ## General behavior
 
