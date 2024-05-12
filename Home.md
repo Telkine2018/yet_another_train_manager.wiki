@@ -79,6 +79,8 @@ This will work even for partial loading and unloading.
 
 For station that can provide/request item/fluid, there is a signal to contains the type of operation (1 loading , 2 unloading)
 
+If the checkbox "Output global stock on red wire" is set, the red signal contains all items/fluid available in the network (filtered with the network mask)
+
 ## Combinator colors
 
 1. Black: not connected
