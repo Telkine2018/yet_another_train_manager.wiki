@@ -1,13 +1,15 @@
 ## Features
 
-* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/requester
-* It can combine pickup for the same delivery (option in requester stations)
+* The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/requester as the great LTN do.
+* It can combine pickup from many different stations for the same delivery (option in requester stations)
 * It can manage different drop off with the same pickup using buffer station
+= It support partial deliveries from buffered trains
 * Train are filtered at each station depending on train composition
 * It use the last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
 * It has native support for Space Exploration elevator with inter-surface deliveries
+* It supports Nullius mods
 * It has **Builder** station to automatically add / remove train depending on the need of the network
-* It has endgame teleport station to help improve traffic flow
+* It has endgame teleport station to help improve traffic flow (require a lot of energy)
 
 ## General behavior
 
@@ -63,23 +65,27 @@ Any signals from the **RED** wire with a negative will be recognized as addition
 
 Any signals from the **GREEN** wire with a negative value will be recognized as threshold definition. If the checkbox **"Use green signal for priority"** is checked, the values are recognized as a priority value by product.
 
-## Combinator output
+## Combinator output on green wire
 
 During a load/unload session, the combinator output the invert value of the content of the train after the session.
 
 So to test the end of the loading of an item/fluid:
 
-`Wait while (output of the combinator) + (content of the train) < 0`
+`Condition: (output of the combinator) + (content of the train) < 0`
 
-to test the unloading of an item/fluid:
+To test the unloading of an item/fluid:
 
-`Wait while (output of the combinator) + (content of the train) > 0`
+`Condition: (output of the combinator) + (content of the train) > 0`
 
 This will work even for partial loading and unloading.
 
 For station that can provide/request item/fluid, there is a signal to contains the type of operation (1 loading , 2 unloading)
 
-If the checkbox "Output global stock on red wire" is set, the red signal contains all items/fluid available in the network (filtered with the network mask)
+Then red wire in output is available to have additional information:  
+- Same a green wire
+- Global stock that contains all items/fluid available in the network (filtered with the network mask)
+- Current delivery (partial)
+- Current delivery (full)
 
 ## Combinator colors
 
@@ -101,7 +107,7 @@ A train can be locked to the depot. Otherwise if a train is scheduled to be empt
 
 ## Refueler station
 
-If present, train low in fuel will be redirected to a refueler station. Otherwise it will be stuck to its depot.
+If present, train low in fuel will be redirected to a refueler station. Otherwise it will be stuck to its depot. The default time before a train need refueling in the settings
 
 ## Builder station
 
@@ -131,7 +137,7 @@ Train limit will work properly with Yatn only if the station name is unique for 
 
 ## Disable signal
 
-A station can be disabled either by configuration or by signal. A disabled station proceed all current operations (delivery, teleport, ...) but does not initiate new ones. When copying a station, it is disabled.
+A station can be disabled either by configuration or by signal. A disabled station proceed all current operations (delivery, teleport, ...) but does not initiate new ones. When copy/paste a station, it is automatically disabled.
 
 ## Precise loading
 
