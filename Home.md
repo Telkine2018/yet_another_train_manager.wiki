@@ -3,7 +3,7 @@
 * The mod Yatm (Yet another train manager) manages a network of train based on the principle of provider/requester as the great LTN do.
 * It can combine pickup from many different stations for the same delivery (option in requester stations)
 * It can manage different drop off with the same pickup using buffer station
-= It support partial deliveries from buffered trains
+* It support partial deliveries from buffered trains
 * Train are filtered at each station depending on train composition
 * It use the last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
 * It has **Builder** station to automatically add / remove train depending on the need of the network
