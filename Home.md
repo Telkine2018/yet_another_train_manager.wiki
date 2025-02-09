@@ -164,6 +164,6 @@ If something goes wrong, switch train with problems to manual mode. The train ca
 
 A [small base showing the basic setup](https://drive.google.com/file/d/18_PdK4ayLPYCnizpQLwhVMjldsMYG8Su/view?usp=drive_link)
 
-A [medium sized base showing the performance and stability](https://drive.google.com/file/d/1z-Qvm0iiBOmwWpefD3rmi0T935YjaByF/view?usp=drive_link)
+A [medium sized base, initialy from factorio 1.1, showing the performance and stability](https://drive.google.com/file/d/1z-Qvm0iiBOmwWpefD3rmi0T935YjaByF/view?usp=drive_link)
 About 3000 SPM
 Use builder station, teleporter station
