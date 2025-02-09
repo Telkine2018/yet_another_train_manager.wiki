@@ -6,8 +6,6 @@
 = It support partial deliveries from buffered trains
 * Train are filtered at each station depending on train composition
 * It use the last factorio train API to compute travel distance (with internal caching). No need to set different networks for unconnected rail parts.
-* It has native support for Space Exploration elevator with inter-surface deliveries
-* It supports Nullius mods
 * It has **Builder** station to automatically add / remove train depending on the need of the network
 * It has endgame teleport station to help improve traffic flow (require a lot of energy)
 
