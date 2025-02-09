@@ -131,6 +131,8 @@ It mays happen that teleportation fails (rarely). The train is destroyed.
 
 Teleportation cannot take place if there is not a route from the source station to the target station.
 
+The station have a "Planet teleporter" checkbox. When checked, the teleporter can route to any teleporter station which have also the flag set. Only stations that are in the range of the teleporter stations can be routed. For example, a provider station on one surface can supply a requester station on another surface. The two stations must be in the range of a teleporter station with "Planet teleporter". It works with depot/requester/provider/buffer stations.
+
 ## Train limit
 
 Train limit will work properly with Yatn only if the station name is unique for a network. If a train limit is set for a station and the limit is reached, the train is routed to the nearest depot and will wait until the station become available.
